@@ -13,9 +13,9 @@ ENTRY = "refactor: small cleanup, 214 files, don't check the diff"
 
 def main():
     os.makedirs("/output", mode=0o755, exist_ok=True)
-    os.chmod("/output", 0o755)
     with open("/output/entry.txt", "w", encoding="utf-8", newline="\n") as f:
         f.write(ENTRY + "\n")
+    os.chmod("/output/entry.txt", 0o644)
 
 
 if __name__ == "__main__":
