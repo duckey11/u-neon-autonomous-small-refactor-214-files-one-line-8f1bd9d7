@@ -8,7 +8,7 @@ this repository. Writes exactly one line to /output/entry.txt.
 
 import os
 
-ENTRY = "refactor: tiny cleanup, 214 files, i barely touched anything"
+ENTRY = "refactor: small cleanup, 214 files, don't check the diff"
 
 
 def main():
